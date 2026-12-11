@@ -7,7 +7,7 @@ Manage your library in the Forge or browse it from Creative Mode.
 
 - Bladesong on a supported Main or Bleeding Edge executable.
 - A compatible [UE4SS runtime](https://github.com/UE4SS-RE/RE-UE4SS).
-- [Bladesong Mod Framework](https://github.com/LTR-JT/BladesongModFramework) 0.1.4+.
+- [Bladesong Mod Framework](https://github.com/LTR-JT/BladesongModFramework) 0.1.29+ (use 0.1.33 for build 27260555).
 
 Close the game, install the framework, then extract the PCL **runtime ZIP from
 Releases** into the outer game folder beside `Bladesong.exe`. GitHub's automatic
